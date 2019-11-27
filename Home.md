@@ -18,20 +18,20 @@ _Pasta 2/Outra filha da pasta 2/picture.png (25kb)_
 
 2. Liste a estrutura de diretório no formato seguinte:
 
-_– Pasta1 (30kb)_
+  _– Pasta1 (30kb)_
 
-_– Filha da pasta 1 (20kb)_
+    _– Filha da pasta 1 (20kb)_
 
-_– Outra filha da pasta 1 (10kb)_
+    _– Outra filha da pasta 1 (10kb)_
 
-_– Pasta 2 (50kb)_
+  _– Pasta 2 (50kb)_
 
-_– Filha da pasta 2 (15kb)_
+    _– Filha da pasta 2 (15kb)_
 
-_– Neta da pasta 2 (45kb)_
+      _– Neta da pasta 2 (45kb)_
 
-_– Outra neta da pasta 2 (5kb)_
+      _– Outra neta da pasta 2 (5kb)_
 
-_– Bisneta da pasta 2 (5kb)_
+        _– Bisneta da pasta 2 (5kb)_
 
-_– Outra filha da pasta 2 (25kb)_
+    _– Outra filha da pasta 2 (25kb)_
